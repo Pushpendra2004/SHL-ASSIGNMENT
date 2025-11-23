@@ -1,0 +1,26 @@
+# Python
+_pycache_/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# IDEs and editors
+.idea/
+.vscode/
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Data
+data/
+vector_store/
+
+# Zip files
+*.zip
+
+# Environment variables
+.env
